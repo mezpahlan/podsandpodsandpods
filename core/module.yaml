@@ -4,8 +4,8 @@ product:
 
 aliases:
   - jvmAndAndroid: [ jvm, android ]
-  
-dependencies: 
+
+dependencies:
   - $libs.jetbrains.androidx.lifecycle.runtime
   - $libs.jetbrains.compose.ui
   - $libs.jetbrains.compose.ui.graphics
@@ -21,5 +21,5 @@ dependencies@jvmAndAndroid:
   - $libs.androidx.core
   - $libs.jetbrains.compose.ui.tooling
 
-test-dependencies: 
+test-dependencies:
   - $libs.kotlin.test
