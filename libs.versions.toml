@@ -1,0 +1,25 @@
+[versions]
+
+androidCompose = "1.13.0"
+appCompat = "1.8.0"
+androidXCore = "1.19.1"
+jetbrainsCompose = "1.13.0"
+kotlinTest = "2.0.21"
+lifecycleRuntime = "2.11.0"
+materialIconsExtended = "1.7.3"
+
+[libraries]
+
+androidx-core = { module = "androidx.core:core-ktx", version.ref = "androidXCore" }
+androidx-compose-ui-test-manifest = { module = "androidx.compose.ui:ui-test-manifest", version.ref = "androidCompose" }
+androidx-app-compat = { module = "androidx.appcompat:appcompat", version.ref = "appCompat" }
+androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "androidCompose" }
+jetbrains-androidx-lifecycle-runtime = { module = "org.jetbrains.androidx.lifecycle:lifecycle-runtime", version.ref = "lifecycleRuntime" }
+jetbrains-compose-ui = { module = "org.jetbrains.compose.ui:ui", version.ref = "jetbrainsCompose" }
+jetbrains-compose-ui-graphics = { module = "org.jetbrains.compose.ui:ui-graphics", version.ref = "jetbrainsCompose" }
+jetbrains-compose-ui-tooling = { module = "org.jetbrains.compose.ui:ui-tooling", version.ref = "jetbrainsCompose" }
+jetbrains-compose-ui-tooling-preview = { module = "org.jetbrains.compose.ui:ui-tooling-preview", version.ref = "jetbrainsCompose" }
+jetbrains-compose-material3 = { module = "org.jetbrains.compose.material3:material3", version.ref = "jetbrainsCompose" }
+jetbrains-compose-material3-adaptive-navigation-suite = { module = "org.jetbrains.compose.material3:material3-adaptive-navigation-suite", version.ref = "jetbrainsCompose" }
+jetbrains-compose-material-icons-extended = { module = "org.jetbrains.compose.material:material-icons-extended", version.ref = "materialIconsExtended" }
+kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlinTest" }
