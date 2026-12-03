@@ -1,0 +1,14 @@
+{
+    "modules": [
+        {
+            "type": "holderModule",
+            "name": "",
+            "root": "/home/mary/Development/pods",
+            "childModuleNames": []
+        }
+    ],
+    "dependencyInfo": [],
+    "sdkInfo": {
+        "homePath": "/home/mary/Android/Sdk"
+    }
+}

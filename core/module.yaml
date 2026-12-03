@@ -4,8 +4,10 @@ product:
 
 aliases:
   - jvmAndAndroid: [ jvm, android ]
+  - nonAndroid: [ jvm, wasmJs ]
 
 dependencies:
+  - $compose.hotReload.runtimeApi
   - $libs.jetbrains.androidx.lifecycle.runtime
   - $libs.jetbrains.compose.ui
   - $libs.jetbrains.compose.ui.graphics
@@ -13,13 +15,15 @@ dependencies:
   - $libs.jetbrains.compose.material3
   - $libs.jetbrains.compose.material3.adaptive.navigation.suite
   - $libs.jetbrains.compose.material.icons.extended
+  - $libs.jetbrains.navigationevent.compose
 
 dependencies@jvmAndAndroid:
-  - $libs.androidx.app.compat
-  - $libs.androidx.activity.compose
-  - $libs.androidx.compose.ui.test.manifest
-  - $libs.androidx.core
   - $libs.jetbrains.compose.ui.tooling
 
 test-dependencies:
   - $libs.kotlin.test
+
+settings:
+  compose:
+    enabled: true
+    version: 1.13.0

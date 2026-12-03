@@ -2,8 +2,19 @@ product:
   type: android/app
 
 settings:
+  compose:
+    enabled: true
+    version: 1.13.0
   android:
+    namespace: uk.co.mezpahlan.pods
     applicationId: uk.co.mezpahlan.pods
+    compileSdk:
+      apiLevel: 37
+      minorApiLevel: 1
+    minSdk: 24
     
 dependencies: 
   - //core
+  - $libs.androidx.activity.compose
+  - $libs.androidx.app.compat
+  - $libs.androidx.core

@@ -1,0 +1,15 @@
+product: jvm/app
+
+dependencies:
+  - //core
+  - $compose.ui
+  - $libs.jetbrains.compose.ui.tooling.preview
+  - $libs.jetbrains.compose.foundation
+  - $libs.jetbrains.compose.foundation.layout
+  - $libs.jetbrains.compose.material3
+
+settings:
+  compose:
+    enabled: true
+    version: 1.13.0
+
