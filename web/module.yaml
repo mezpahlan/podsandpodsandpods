@@ -1,0 +1,10 @@
+product: wasm-js/app
+
+dependencies:
+  - //core
+  - $libs.jetbrains.compose.ui
+
+settings:
+  compose:
+    enabled: true
+    version: 1.13.0

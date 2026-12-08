@@ -2,3 +2,4 @@ modules:
   - android
   - core
   - jvm
+  - web
