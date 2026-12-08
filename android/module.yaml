@@ -1,6 +1,9 @@
 product:
   type: android/app
 
+apply:
+  - //common.module-template.yaml
+
 settings:
   compose:
     enabled: true

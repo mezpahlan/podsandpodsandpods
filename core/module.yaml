@@ -2,6 +2,9 @@ product:
   type: kmp/lib
   platforms: [ jvm, android, wasmJs ]
 
+apply:
+  - //common.module-template.yaml
+
 aliases:
   - jvmAndAndroid: [ jvm, android ]
   - nonAndroid: [ jvm, wasmJs ]
